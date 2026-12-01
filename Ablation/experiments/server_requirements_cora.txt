@@ -1,0 +1,2 @@
+# Optional official backbones; resolve in an isolated environment.
+-r ../../requirements-backbones.txt

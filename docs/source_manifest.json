@@ -1,0 +1,226 @@
+{
+  "description": "Original source hashes before release portability and documentation edits. Original experiment trees were not edited.",
+  "files": [
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/base_modeling.py",
+      "release": "chronos-2/chronos_spatial_v3/base_modeling.py",
+      "source_sha256": "0a9ab5798aa3f1007a7b5554513d0d5bd98238f368e5a1d2ddaf8ab900843367"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/common.py",
+      "release": "chronos-2/chronos_spatial_v3/common.py",
+      "source_sha256": "d89b59773a9e3cec1c9dd03fdf9f8b5b0ca3312c56e4cc38eb58b87d527a28b1"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/data.py",
+      "release": "chronos-2/chronos_spatial_v3/data.py",
+      "source_sha256": "0cdee8e73017353a04c053ab82e5888faa59bc1d0f97cc8c0e09179f934f7b74"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/DESIGN.md",
+      "release": "chronos-2/chronos_spatial_v3/DESIGN.md",
+      "source_sha256": "fad13ac9db986fc7c329928e78e9cda9673ea2db433b62e3e5acaa4791a00dd5"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/eval.py",
+      "release": "chronos-2/chronos_spatial_v3/eval.py",
+      "source_sha256": "2afb4365222a96aee1e9fd65cb59ac37933def25db27094597781aa10ea86211"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/eval_runner.py",
+      "release": "chronos-2/chronos_spatial_v3/eval_runner.py",
+      "source_sha256": "795db4cd481a205a986a7fe7bcbb431bb45b24c7edc5c7b839172495bf5fd079"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/modeling.py",
+      "release": "chronos-2/chronos_spatial_v3/modeling.py",
+      "source_sha256": "89deb65ce7a42134012051725dc70b1ed3ebba7e34c7c29359159abd53f09cd0"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/README.md",
+      "release": "chronos-2/chronos_spatial_v3/README.md",
+      "source_sha256": "4bf588e621e35f93e1a36d19333a14dced69f30f7159341e5305c27bc732f243"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/run_module_ablation.py",
+      "release": "chronos-2/chronos_spatial_v3/run_module_ablation.py",
+      "source_sha256": "31b9d9f3dfa8b051a9100004a14bbf40d06a9f13881f833b6b9962cb58f1afee"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/train.py",
+      "release": "chronos-2/chronos_spatial_v3/train.py",
+      "source_sha256": "101b6525374856228478bcbd8f149bd41b83a71bc91c179069674e2105e50dab"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/train_runner.py",
+      "release": "chronos-2/chronos_spatial_v3/train_runner.py",
+      "source_sha256": "0e3e7ca373f88274feff5cf686817bcbf96d31da1f4d9ef9d16f0df91cfa7541"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/tests/test_module_routing_modes.py",
+      "release": "chronos-2/chronos_spatial_v3/tests/test_module_routing_modes.py",
+      "source_sha256": "b466e1db1937868c0e7d8c4ebe75fbd7a4b7772a97a33b3e839419ec6b69d215"
+    },
+    {
+      "source": "models/chronos-2/chronos_spatial_v3/tests/test_runtime_optimizations.py",
+      "release": "chronos-2/chronos_spatial_v3/tests/test_runtime_optimizations.py",
+      "source_sha256": "745f56fedd6ec09cf6c1ddad904199779471cca5009115af409bcdcbc91cc71a"
+    },
+    {
+      "source": "models/Ablation/src/ablation/paths.py",
+      "release": "Ablation/src/ablation/paths.py",
+      "source_sha256": "a3b85f5df42a0bac423d4b18471d9ccf95e52ae9d22711f5645a9dd4e4bec30d"
+    },
+    {
+      "source": "models/Ablation/src/ablation/protocol.py",
+      "release": "Ablation/src/ablation/protocol.py",
+      "source_sha256": "99942721e5d892c298ff31cb58d31edc7fbb180518a20bffb306544544bcd919"
+    },
+    {
+      "source": "models/Ablation/src/ablation/__init__.py",
+      "release": "Ablation/src/ablation/__init__.py",
+      "source_sha256": "cea2d0e64d7980fd8d1f2ffb9f5033b469b8b8befd937b9c109db40ba3418126"
+    },
+    {
+      "source": "models/Ablation/src/ablation/adapters/adapts.py",
+      "release": "Ablation/src/ablation/adapters/adapts.py",
+      "source_sha256": "716912ffe1478fab803771f9a506bd6bd8e25c9ae5e122c6f3284bdd745826fc"
+    },
+    {
+      "source": "models/Ablation/src/ablation/adapters/adapts_forecast.py",
+      "release": "Ablation/src/ablation/adapters/adapts_forecast.py",
+      "source_sha256": "e6ea455fdbd07185c9396d565cf470c92e775e07c639119635b9272dea79f8a4"
+    },
+    {
+      "source": "models/Ablation/src/ablation/adapters/cora.py",
+      "release": "Ablation/src/ablation/adapters/cora.py",
+      "source_sha256": "314fb2a608a28e905f8041ee53844efa1bfa911a6a689591f0a82ac6b44997c3"
+    },
+    {
+      "source": "models/Ablation/src/ablation/adapters/v3.py",
+      "release": "Ablation/src/ablation/adapters/v3.py",
+      "source_sha256": "3f63377ccbb37858b8805a1b80d1e2bc06128d58ac81f575f8a390ae2ec61ad3"
+    },
+    {
+      "source": "models/Ablation/src/ablation/adapters/__init__.py",
+      "release": "Ablation/src/ablation/adapters/__init__.py",
+      "source_sha256": "ede441fa9a1dab506cbd26ee35f4386dcd35e4a84e594a92bef5294ca088bb02"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/cora_proxies.py",
+      "release": "Ablation/src/ablation/backbones/cora_proxies.py",
+      "source_sha256": "1895294d8f39f5d95d608d4d722acc7cc92d99ce264a03fcdad80b5f49f504f1"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/layout.py",
+      "release": "Ablation/src/ablation/backbones/layout.py",
+      "source_sha256": "a22c35c57327cbec4d7865c09b83d3f46ac3df15765c6671f68099296f4687a3"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/moirai.py",
+      "release": "Ablation/src/ablation/backbones/moirai.py",
+      "source_sha256": "5f96992ac0c226e15b1f220952262938d2df0c95d8e0a679819c513b8e40a390"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/moirai_cora.py",
+      "release": "Ablation/src/ablation/backbones/moirai_cora.py",
+      "source_sha256": "0eb368fdfa6495e1f0c3caa801c2d84c2dbb577ccab818ad77035e57e58ca388"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/sundial.py",
+      "release": "Ablation/src/ablation/backbones/sundial.py",
+      "source_sha256": "429ebfae9d76c5941446a18e03db0d6ff2fa2f0af76c95aaa20e8990204f1dea"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/timesfm.py",
+      "release": "Ablation/src/ablation/backbones/timesfm.py",
+      "source_sha256": "d193244b42967a78abcb5935dfa05e27246dcbc04dd0ef75624f4ac7f457266f"
+    },
+    {
+      "source": "models/Ablation/src/ablation/backbones/__init__.py",
+      "release": "Ablation/src/ablation/backbones/__init__.py",
+      "source_sha256": "627c16265a50c03f55605a459f1a9a5467a719fc175bc31a5819ef1d38011b50"
+    },
+    {
+      "source": "models/Ablation/experiments/cora_longest_prefix.py",
+      "release": "Ablation/experiments/cora_longest_prefix.py",
+      "source_sha256": "028adc98c7d0a6eedf742100bef03ecbbc98817235427d2a6014adc14675c622"
+    },
+    {
+      "source": "models/Ablation/experiments/eval_moirai_solar_zeroshot.py",
+      "release": "Ablation/experiments/eval_moirai_solar_zeroshot.py",
+      "source_sha256": "d5d2902c2205e0547f781c3bd3282802ad1303c007d28c6788c2d5e7de125adf"
+    },
+    {
+      "source": "models/Ablation/experiments/run_cora_longest_prefix.sh",
+      "release": "Ablation/experiments/run_cora_longest_prefix.sh",
+      "source_sha256": "efc35501b94f8b9488859ed77899c123ec3682d0cf5092a67445e13983a7022f"
+    },
+    {
+      "source": "models/Ablation/experiments/server_requirements_cora.txt",
+      "release": "Ablation/experiments/server_requirements_cora.txt",
+      "source_sha256": "ff35d8474225237391eeb0f1ece37c8e33be2c3ed1ef8060a02730fb763bacfd"
+    },
+    {
+      "source": "models/Ablation/experiments/SERVER_RUN.md",
+      "release": "Ablation/experiments/SERVER_RUN.md",
+      "source_sha256": "6b56e7bb92938653e3221bbb5479b94206d00d4c5ea89fddaf0a58c8584e7dbd"
+    },
+    {
+      "source": "models/Ablation/tests/test_protocol_and_adapters.py",
+      "release": "Ablation/tests/test_protocol_and_adapters.py",
+      "source_sha256": "cb136b767eb3bcfb1d7717680988eddaf6bb581efd106229551b24b8599d6c1e"
+    },
+    {
+      "source": "models/Ablation/README.md",
+      "release": "Ablation/README.md",
+      "source_sha256": "a83bf64a9fbb17fdeba02093274320f411087f60d1fccadba06b52943ab01fd0"
+    },
+    {
+      "source": "models/stothash_native_transfer/bridge.py",
+      "release": "stothash_native_transfer/bridge.py",
+      "source_sha256": "343cabe156fb31e803ff84f216225eadd5ef7dbfe77fb5cf995a6b2e2396a405"
+    },
+    {
+      "source": "models/stothash_native_transfer/cached_data.py",
+      "release": "stothash_native_transfer/cached_data.py",
+      "source_sha256": "bfdbdd86932ff534384632281811d669f98b709ed066b689c8ca71eff728786c"
+    },
+    {
+      "source": "models/stothash_native_transfer/run.py",
+      "release": "stothash_native_transfer/run.py",
+      "source_sha256": "0652000aadee1364eee42b8dc1fc205e13b8bd2215102cae674c84099010177b"
+    },
+    {
+      "source": "models/stothash_native_transfer/test_bridge.py",
+      "release": "stothash_native_transfer/test_bridge.py",
+      "source_sha256": "76721ae1dbbd4245a3718acd01e51d3bfb6b714fb138e3897e22169bd08be286"
+    },
+    {
+      "source": "models/chronos-2/rebuttal_a1_a4/core/modeling.py",
+      "release": "stothash_native_transfer/reference/modeling.py",
+      "source_sha256": "b3181ed44702fecc0bb0e158afd431ab01e06513d4f009a1f8299ce86c5362cc"
+    },
+    {
+      "source": "models/chronos-2/rebuttal_a1_a4/core/base_modeling.py",
+      "release": "stothash_native_transfer/reference/base_modeling.py",
+      "source_sha256": "0a9ab5798aa3f1007a7b5554513d0d5bd98238f368e5a1d2ddaf8ab900843367"
+    },
+    {
+      "source": "models/chronos-2/rebuttal_a1_a4/core/data.py",
+      "release": "stothash_native_transfer/reference/data.py",
+      "source_sha256": "0cdee8e73017353a04c053ab82e5888faa59bc1d0f97cc8c0e09179f934f7b74"
+    },
+    {
+      "source": "models/chronos-2/rebuttal_a1_a4/core/common.py",
+      "release": "stothash_native_transfer/reference/common.py",
+      "source_sha256": "d89b59773a9e3cec1c9dd03fdf9f8b5b0ca3312c56e4cc38eb58b87d527a28b1"
+    }
+  ],
+  "excluded": [
+    "Third-party backbone snapshots, weights, environments, caches and data",
+    "Chronos_CoRA training suite and third-party implementation (optional external dependency)",
+    "Local queue/watchdog/background launchers, efficiency and rebuttal campaigns, historical reports",
+    "Native controller/check_data scripts and stothash_native_recovery_20261101 (machine-specific CUDA recovery)"
+  ]
+}

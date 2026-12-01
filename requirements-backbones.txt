@@ -1,0 +1,11 @@
+# Optional cross-backbone environment; install separately from the core environment.
+# Official Uni2TS currently constrains torch<2.5 and numpy~=1.26.0.
+# Do not install this into a newer core environment without reviewing its resolver plan.
+uni2ts @ git+https://github.com/SalesforceAIResearch/uni2ts.git
+timesfm @ git+https://github.com/google-research/timesfm.git
+einops>=0.7
+pandas>=2.2
+openpyxl>=3.1
+transformers>=4.49,<5
+# CoRA Plugin is loaded from an external checkout (STOTHASH_CORA_ROOT).
+# AdaPTS and native Toto/TiRex runtimes are optional external installations; see README.

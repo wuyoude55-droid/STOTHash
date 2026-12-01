@@ -1,0 +1,12 @@
+# Core Chronos-2 training/evaluation and CPU checks. Python >= 3.11.
+# Install a PyTorch build appropriate for your platform/CUDA runtime first.
+torch>=2.4,<3
+numpy>=1.26
+pandas>=2.2
+openpyxl>=3.1
+tqdm>=4.66
+chronos-forecasting>=2.3,<3
+transformers>=4.49,<5
+huggingface-hub[cli]>=0.34,<1
+safetensors>=0.5
+# Optional backbone/comparison runtimes: see README.md and requirements-backbones.txt.

@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+*.egg-info/
+build/
+dist/
+# Environments
+.venv/
+venv/
+env/
+.pixi/
+.conda/
+# Hugging Face / model assets
+.cache/
+hf_home/
+hf_cache/
+.huggingface/
+**/models/
+checkpoints/
+weights/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.onnx
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+# Data and generated experiments
+datasets/
+Datas/
+data_cache/
+outputs/
+runs/
+logs/
+results/
+wandb/
+mlruns/
+lightning_logs/
+repro_outputs/
+*.npy
+*.npz
+*.parquet
+*.csv
+*.xlsx
+*.log
+*.tmp
+*.pid
+*.zip
+*.tar
+*.tar.gz
+# Optional upstream source checkouts
+external/
+# Local secrets and IDE state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
