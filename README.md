@@ -5,6 +5,10 @@
 **Youde Wu, Liang Xie, Jinhao Ding**  
 Research code for AAAI 2027.
 
+[Technical Appendix (PDF)](./STOTHash_Technical_Appendix.pdf) provides the complete
+proofs, full 9-benchmark results, cross-backbone tables, ablations, and routing
+diagnostics.
+
 STOTHash adapts frozen time-series foundation models with selective
 cross-variable interaction. During training, sampled Sinkhorn optimal transport
 (OT) affinities supervise transport-pattern hash codes and neighbor rankings.
@@ -31,6 +35,7 @@ released parsers; CPU and syntax checks do not establish reproduced paper scores
 |   |-- reference/               # transfer-specific STOTHash core
 |   |-- bridge.py, run.py         # native Toto/TiRex adapter and train/test runner
 |   `-- prepare_cache.py          # reproducible train-standardized cache preparation
+|-- STOTHash_Technical_Appendix.pdf # proofs, full results, ablations and diagnostics
 |-- docs/                         # source provenance, dependencies and verification
 |-- requirements.txt              # core Chronos-2 environment
 |-- requirements-backbones.txt    # optional cross-backbone environment
